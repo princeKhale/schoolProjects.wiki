@@ -1,0 +1,10 @@
+# Mimic Square
+
+## Intro
+My fist project, along with my fellow classmate Qiudong Xue, is a simple game called Mimic Square. The Object of the game is to recreate in the play area a shape that is given to you to the play area's left. These shapes are made up of small squares of predefined width and height. The game is implemented on the Altera DE2-115 FPGA board via verilog design. Implementing a game in hardware proved to be a challenge, but I feel both my partner and I learned a lot from our time spent on this project.
+
+## VGA
+For this project we needed to implement a VGA output, and oh boy was this hard to find help with. Hardly any source we searched offered any information other than timings needed for certain resolutions. Eventually we worked out how to create a hv_sync module, with the help of the Altera Demonstrations, and understand what was what. We went with a 640X480 resoltution because one, to drive this resolution over VGA requires around a ~25mhz clock, and two we had space to consider. The DE2 board has a video DAC(Digital to Audio Converter) that takes 3, 8-bit digital channels; one for Red, Green, and Blue. These are then converted into their analog equivalents and sent to the monitor. 
+
+## Game Implementation 
+In this game you have a field of white squares on the left and a play area on the right. On each level you are given a shape to make with squares falling from the top of the play area. These shapes are given by coloring a certain number of the white grid squares green and are predefined by us the programmers. In the play area one square at a time falls at a set speed and there is collision detection on the sides of the play area and any squares already in said play area. The squares can be moved horizontally, both left and right, by one square length at a time. When a square collides with another in a set column the number of squares in the column, which is stored in a register, is incremented and checked against the shape given. 
