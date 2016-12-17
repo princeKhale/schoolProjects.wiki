@@ -11,4 +11,5 @@ In this game you have a field of white squares on the left and a play area on th
 
 ### Video Demo
 This is just a short video demonstration of our project in action!
-https://www.youtube.com/watch?v=Lqlf1Y-vHxg
+https://www.youtube.com/watch?v=Lqlf1Y-vHxg 
+Also feel free to request a pull of our project, its a zip file containing everything including a Quartus project file.
